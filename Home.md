@@ -1,5 +1,3 @@
-Welcome to the lts-parent wiki!
-
 在开源社区开源版本基础上增加了新的功能：
 
 lts-admin：
