@@ -1,8 +1,7 @@
-
-//#注册中心地址，可以是zk，也可以是redis
+# 注册中心地址，可以是zk，也可以是redis
 registryAddress=zookeeper://127.0.0.1:2181
 
-//# JobTracker的监听端口
+# JobTracker的监听端口
 listenPort=3502
 
 # 集群名称
